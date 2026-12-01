@@ -1,8 +1,7 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=170&section=header&text=Shan%20Iqbal&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Turning%20ideas%20into%20real-world%20products&descAlignY=60&descSize=18" width="100%" alt="Shan Iqbal" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=150&section=header&text=Shan%20Iqbal&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=50" width="100%" alt="Shan Iqbal" />
 
 ```
 const shan = {
-  mission:  "Turn ideas into real-world products that solve everyday problems",
   focus:    ["Web Apps", "Mobile Apps"],
   languages:["TypeScript", "JavaScript", "HTML5", "CSS3"],
   frontend: ["React", "Next.js"],
@@ -29,4 +28,3 @@ const shan = {
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=90&section=footer" width="100%" alt="" />
-
