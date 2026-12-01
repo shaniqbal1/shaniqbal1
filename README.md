@@ -1,8 +1,6 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=170&section=header&text=Shan%20Iqbal&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Turning%20ideas%20into%20real-world%20products&descAlignY=60&descSize=18" width="100%" alt="Shan Iqbal" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=700&lines=Building+something+new+%F0%9F%9A%80;Turning+ideas+into+real+products;Solving+everyday+problems+with+code;Web+apps+%2B+Mobile+apps" alt="typing" />
-</p>
+
 
 ```ts
 const shan = {
