@@ -1,7 +1,5 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=170&section=header&text=Shan%20Iqbal&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Turning%20ideas%20into%20real-world%20products&descAlignY=60&descSize=18" width="100%" alt="Shan Iqbal" />
 
-
-
 ```ts
 const shan = {
   mission:  "Turn ideas into real-world products that solve everyday problems",
@@ -21,7 +19,7 @@ const shan = {
 </p>
 
 <p align="center">
-  <b>Code with purpose. Build things people actually use.</b>
+  <b>Code with purpose.</b>
 </p>
 
 <p align="center">
