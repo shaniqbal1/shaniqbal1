@@ -9,7 +9,7 @@ const shan = {
   backend:  ["Node.js", "Express", "Fastify"],
   data:     ["MongoDB + Mongoose", "PostgreSQL", "Firebase"],
   tools:    ["Git", "GitHub"],
-  now:      "Building something new that makes daily life easier",
+  now:      "Building something that makes daily life easier",
 } as const;
 ```
 
