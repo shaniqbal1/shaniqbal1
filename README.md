@@ -1,20 +1,29 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=170&section=header&text=Shan%20Iqbal&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer&descAlignY=60&descSize=18" width="100%" alt="Shan Iqbal" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=170&section=header&text=Shan%20Iqbal&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Turning%20ideas%20into%20real-world%20products&descAlignY=60&descSize=18" width="100%" alt="Shan Iqbal" />
 
-```js
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=700&lines=Building+something+new+%F0%9F%9A%80;Turning+ideas+into+real+products;Solving+everyday+problems+with+code;Web+apps+%2B+Mobile+apps" alt="typing" />
+</p>
+
+```ts
 const shan = {
-  role:     "Full-Stack Developer",
-  focus:    ["Web apps", "REST APIs"],
-  frontend: ["HTML5", "CSS3", "JavaScript", "React", "Next.js"],
+  mission:  "Turn ideas into real-world products that solve everyday problems",
+  focus:    ["Web Apps", "Mobile Apps"],
+  languages:["TypeScript", "JavaScript", "HTML5", "CSS3"],
+  frontend: ["React", "Next.js"],
+  mobile:   ["React Native"],
   backend:  ["Node.js", "Express", "Fastify"],
   data:     ["MongoDB + Mongoose", "PostgreSQL", "Firebase"],
   tools:    ["Git", "GitHub"],
-  motto:    "Ship it. Learn from it. Make it better.",
-  status:   "Building something new right now 🚀",
-};
+  now:      "Building something new that makes daily life easier",
+} as const;
 ```
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,nodejs,express,fastify,mongodb,postgres,firebase,git,github&perline=13" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=ts,js,html,css,react,nextjs,nodejs,express,fastify,mongodb,postgres,firebase,git,github&perline=14" alt="skills" />
+</p>
+
+<p align="center">
+  <b>Code with purpose. Build things people actually use.</b>
 </p>
 
 <p align="center">
