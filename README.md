@@ -4,17 +4,17 @@
 const shan = {
   focus:    ["Web Apps", "Mobile Apps"],
   languages:["TypeScript", "JavaScript", "HTML5", "CSS3"],
-  frontend: ["React", "Next.js"],
+  frontend: ["React", "React Hooks", "Next.js"],
   mobile:   ["React Native"],
   backend:  ["Node.js", "Express", "Fastify"],
   data:     ["MongoDB + Mongoose", "PostgreSQL", "Firebase"],
-  tools:    ["Git", "GitHub"],
+  tools:    ["Git", "GitHub", "Postman", "pnpm"],
   now:      "Building something that makes daily life easier",
 } as const;
 ```
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,html,css,react,nextjs,nodejs,express,fastify,mongodb,postgres,firebase,git,github&perline=14" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=ts,js,html,css,react,nextjs,nodejs,express,fastify,mongodb,postgres,firebase,git,github,postman,pnpm&perline=16" alt="skills" />
 </p>
 
 <p align="center">
