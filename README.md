@@ -10,7 +10,7 @@ const shan = {
   data:     ["MongoDB + Mongoose", "PostgreSQL", "Firebase"],
   tools:    ["Git", "GitHub", "Postman", "pnpm"],
   now:      "Building something that makes daily life easier",
-} as const;
+}
 ```
 
 <p align="center">
